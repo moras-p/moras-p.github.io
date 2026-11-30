@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Cube Vision",
+  "short_name": "Cube Vision",
+  "description": "On-device Rubik's Cube tracking lab",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#11151b",
+  "theme_color": "#11151b",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
